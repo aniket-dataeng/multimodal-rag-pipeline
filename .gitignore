@@ -1,0 +1,25 @@
+# Python local files
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Terraform local state and secrets
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+*.tfvars
+
+# dbt configuration overrides & logs
+dbt_modules/
+dbt_packages/
+logs/
+target/
+profiles.yml
+
+# Personal IDE configuration
+.idea/
+.vscode/
+.DS_Store
